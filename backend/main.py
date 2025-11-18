@@ -10,6 +10,7 @@ import logging
 from datetime import datetime, timedelta, timezone
 from typing import Any, Dict, List, Optional
 
+from dotenv import load_dotenv
 import google.generativeai as genai
 import requests
 
@@ -141,6 +142,7 @@ class Settings(BaseModel):
     )
 
 
+load_dotenv()
 settings = Settings()
 logger = logging.getLogger("algo_trade_backend")
 app = FastAPI(title="Algo Trade Simulator API", version="0.2.0")
