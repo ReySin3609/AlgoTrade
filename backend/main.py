@@ -27,6 +27,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from passlib.context import CryptContext
 from pydantic import BaseModel, EmailStr, Field
 
+load_dotenv()
 TRUTHY_ENV_VALUES = {"1", "true", "yes", "on"}
 WATCHLIST_SYMBOLS = ["AAPL", "MSFT", "GOOGL", "AMZN", "TSLA", "NVDA"]
 DEFAULT_STRATEGIES: List[Dict[str, Any]] = [
@@ -142,7 +143,6 @@ class Settings(BaseModel):
     )
 
 
-load_dotenv()
 settings = Settings()
 logger = logging.getLogger("algo_trade_backend")
 app = FastAPI(title="Algo Trade Simulator API", version="0.2.0")
