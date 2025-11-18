@@ -145,7 +145,7 @@ class Settings(BaseModel):
 
 settings = Settings()
 logger = logging.getLogger("algo_trade_backend")
-app = FastAPI(title="Algo Trade Simulator API", version="0.2.0")
+app = FastAPI(title="Alpha Edge API", version="0.2.0")
 
 
 class MongoStore:

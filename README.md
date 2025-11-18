@@ -1,6 +1,6 @@
-# Algo Trade Simulator
+#Alpha Edge
 
-**Algo Trade Simulator** is a full-stack algorithmic trading platform that empowers users to backtest, simulate, and analyze quantitative trading strategies using live market data. It combines a powerful Python and FastAPI backend with a responsive React and TypeScript frontend to deliver a seamless, feature-rich experience.
+**Alpha Edge** is a full-stack algorithmic trading platform that empowers users to backtest, simulate, and analyze quantitative trading strategies using live market data. It combines a powerful Python and FastAPI backend with a responsive React and TypeScript frontend to deliver a seamless, feature-rich experience.
 
 At the heart of the simulator is a robust quantitative analysis engine that allows users to train and evaluate trading models based on historical data. The platform's initial machine learning capabilities are built around Simple Moving Average (SMA) crossover strategies—a cornerstone of technical analysis. Users can select a stock, define their short and long-term windows, and train the model on five years of historical data. The backend then calculates key performance metrics such as total return, annualized return, win rate, and max drawdown, providing a clear picture of the strategy's viability.
 
@@ -18,7 +18,7 @@ Enhancing the user experience is an AI-powered chatbot, driven by Google Gemini,
 *   **Interactive Dashboard:** Monitor your portfolio, track simulations, and view key analytics from a centralized home dashboard.
 *   **Modern Tech Stack:** Built with React, TypeScript, Python, and FastAPI for a high-performance, scalable, and maintainable application.
 
-Whether you're a seasoned quant or just beginning to explore the world of algorithmic trading, the Algo Trade Simulator provides a powerful and intuitive platform to test your ideas and hone your strategies.
+Whether you're a seasoned quant or just beginning to explore the world of algorithmic trading, Alpha Edge provides a powerful and intuitive platform to test your ideas and hone your strategies.
 
 ## Getting started
 
